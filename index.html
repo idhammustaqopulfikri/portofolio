@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Idham Mustaqopul Fikri | Web Developer & UI/UX Designer</title>
+  <meta name="description" content="Portofolio profesional Idham Mustaqopul Fikri — Web Developer, UI/UX Designer, dan Programmer yang berfokus pada website modern, aplikasi web, dan pengalaman digital premium." />
+  <meta name="keywords" content="portofolio, web developer, UI UX designer, frontend developer, PHP, Laravel, WordPress" />
+  <meta property="og:title" content="Idham Mustaqopul Fikri | Web Developer & UI/UX Designer" />
+  <meta property="og:description" content="Jelajahi proyek, keahlian, pengalaman, sertifikat, dan portofolio digital saya." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Page loading -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-orbit">
+      <span></span><span></span><span></span>
+      <div class="loader-logo">IM</div>
+    </div>
+    <p>Loading portfolio</p>
+  </div>
+
+  <!-- Cursor + progress -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar-wrap" id="navbar">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="brand" data-scroll>
+        <span class="brand-mark">IM</span>
+        <span class="brand-text">Idham<span> Mustaqopul Fikri</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active" data-scroll>Home</a>
+        <a href="#about" class="nav-link" data-scroll>About</a>
+        <a href="#skills" class="nav-link" data-scroll>Skills</a>
+        <a href="#projects" class="nav-link" data-scroll>Projects</a>
+        <a href="#experience" class="nav-link" data-scroll>Experience</a>
+        <a href="#certificates" class="nav-link" data-scroll>Certificates</a>
+        <a href="#contact" class="nav-link" data-scroll>Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">
+          <span class="theme-icon">☀</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <canvas class="particle-canvas" id="particles" aria-hidden="true"></canvas>
+      <div class="hero-glow glow-one" aria-hidden="true"></div>
+      <div class="hero-glow glow-two" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-copy reveal-up">
+          <div class="hero-badge"><span class="pulse-dot"></span> Available for freelance projects</div>
+          <p class="eyebrow">Hello, I am</p>
+          <h1 class="hero-name" id="heroName">Idham Mustaqopul Fikri</h1>
+          <h2 class="typing-title"><span id="typingText"></span><span class="typing-caret"></span></h2>
+          <p class="hero-description" id="heroDescription"></p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-ghost magnetic" data-scroll>
+              <span>Explore My Work</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="social-row" id="heroSocials"></div>
+        </div>
+
+        <div class="hero-visual reveal-scale">
+          <div class="profile-orbit" aria-hidden="true"></div>
+          <div class="profile-frame float-soft">
+            <img src="assets/img/image.png" alt="Foto profil Idham Mustaqopul Fikri" />
+            <div class="profile-status"><span></span> Open to work</div>
+          </div>
+          <div class="hero-chip chip-one float-soft">5+ Projects</div>
+          <div class="hero-chip chip-two float-soft">Clean Code</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <span class="section-index">01</span>
+          <div>
+            <p class="eyebrow">About Me</p>
+            <h2>Building digital experiences with <span class="gradient-text">purpose and precision</span></h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal-left">
+            <div class="about-photo-wrap">
+              <img src="assets/img/image.png" alt="Foto profil" />
+              <div class="about-photo-glow"></div>
+            </div>
+            <div class="about-mini-card">
+              <strong id="aboutYears">3+</strong>
+              <span>Years of experience</span>
+            </div>
+          </div>
+
+          <div class="about-content reveal-right">
+            <p class="lead" id="aboutLead"></p>
+            <p id="aboutText"></p>
+            <div class="info-list" id="aboutInfo"></div>
+            <div class="stats-grid" id="aboutStats"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <span class="section-index">02</span>
+          <div>
+            <p class="eyebrow">My Skills</p>
+            <h2>Technologies I use to <span class="gradient-text">craft modern products</span></h2>
+          </div>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <span class="section-index">03</span>
+          <div>
+            <p class="eyebrow">My Projects</p>
+            <h2>Selected work with <span class="gradient-text">real-world impact</span></h2>
+          </div>
+        </div>
+
+        <div class="project-filters reveal-up" id="projectFilters" role="tablist" aria-label="Project filters"></div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <span class="section-index">04</span>
+          <div>
+            <p class="eyebrow">Experience & Education</p>
+            <h2>A journey shaped by <span class="gradient-text">learning and delivery</span></h2>
+          </div>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="section certificates-section" id="certificates">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <span class="section-index">05</span>
+          <div>
+            <p class="eyebrow">Certificates</p>
+            <h2>Credentials that support <span class="gradient-text">continuous growth</span></h2>
+          </div>
+        </div>
+        <div class="certificates-grid" id="certificatesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <span class="section-index">06</span>
+          <div>
+            <p class="eyebrow">Contact Me</p>
+            <h2>Let’s build something <span class="gradient-text">exceptional together</span></h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <p class="lead">Have a project in mind, a collaboration idea, or just want to say hello? Send a message and I’ll get back to you.</p>
+            <div class="contact-list" id="contactList"></div>
+            <div class="social-row contact-socials" id="contactSocials"></div>
+          </div>
+
+          <form class="contact-form reveal-right" id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+                <small class="error-text">Please enter your name.</small>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                <small class="error-text">Please enter a valid email.</small>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry" required />
+              <small class="error-text">Please enter a subject.</small>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+              <small class="error-text">Please write a message.</small>
+            </div>
+            <button type="submit" class="btn btn-primary magnetic submit-btn" id="submitBtn">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M22 2 11 13" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand" data-scroll>
+          <span class="brand-mark">IM</span>
+          <span class="brand-text">Idham<span>Mustaqopul Fikri</span></span>
+        </a>
+        <p>Crafting premium web experiences with clean code, thoughtful design, and modern technology.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <a href="#home" data-scroll>Home</a>
+        <a href="#about" data-scroll>About</a>
+        <a href="#skills" data-scroll>Skills</a>
+        <a href="#projects" data-scroll>Projects</a>
+        <a href="#experience" data-scroll>Experience</a>
+        <a href="#certificates" data-scroll>Certificates</a>
+        <a href="#contact" data-scroll>Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <div class="footer-socials" id="footerSocials"></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Idham Mustaqopul Fikri. All rights reserved.</p>
+      <button class="back-top" id="backTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Certificate modal -->
+  <div class="modal-custom" id="certificateModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close-modal aria-label="Close certificate">×</button>
+      <img id="modalImage" src="" alt="Certificate preview" />
+      <div class="modal-info">
+        <h3 id="modalTitle"></h3>
+        <p id="modalProvider"></p>
+        <a id="modalLink" href="#" target="_blank" rel="noopener" class="btn btn-ghost">View Certificate</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project details modal -->
+  <div class="modal-custom" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card project-modal-card" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+      <button class="modal-close" data-close-modal aria-label="Close project details">×</button>
+      <img id="projectModalImage" src="" alt="Project preview" />
+      <div class="modal-info">
+        <span class="modal-tag" id="projectModalTag"></span>
+        <h3 id="projectModalTitle"></h3>
+        <p id="projectModalDescription"></p>
+        <div class="tech-list" id="projectModalTech"></div>
+        <div class="modal-actions">
+          <a id="projectModalLive" href="#" target="_blank" rel="noopener" class="btn btn-primary">Live Demo</a>
+          <a id="projectModalGithub" href="#" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/js/data.js?v=3"></script>
+  <script src="assets/js/main.js?v=4"></script>
+</body>
+</html>
